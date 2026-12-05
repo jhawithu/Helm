@@ -1,0 +1,55 @@
+Helm Tutorial – Video 3
+Execution order
+
+Copy the complete command sequence
+# 1. List repositories
+helm repo list
+
+# 2. Add Bitnami repository
+helm repo add bitnami https://charts.bitnami.com/bitnami
+
+# 3. Verify repository
+helm repo list
+
+# 4. Update repository information
+helm repo update
+
+# 5. Search MySQL charts
+helm search repo mysql
+
+# 6. Count search output lines
+helm search repo mysql | wc -l
+
+# 7. Search all MySQL chart versions
+helm search repo mysql --versions
+
+# 8. Search MySQL on Artifact Hub
+helm search hub mysql
+
+# 9. Count Artifact Hub output lines
+helm search hub mysql | wc -l
+
+# 10. Install Redis
+helm install my-redis bitnami/redis
+
+# 11. List Helm releases
+helm list
+
+# 12. Verify Kubernetes pods
+kubectl get pods
+
+# 13. Uninstall Redis
+helm uninstall my-redis
+
+# 14. Verify release removal
+helm list
+
+# 15. Check MySQL chart version availability
+helm search repo bitnami/mysql --versions | grep 14.0.3
+
+# 16. Install MySQL with specific chart version
+helm install my-mysql1234 bitnami/mysql --version=14.0.3
+
+# 17. List releases
+helm list
+
